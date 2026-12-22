@@ -1,4 +1,4 @@
-<img width="2160" height="164" alt="image" src="https://github.com/user-attachments/assets/2f431493-67af-4715-97fc-1d6b00744e48" />
+
 ---
 layout: post
 title: "카메라 FPS와 Latency의 차이"
@@ -19,6 +19,8 @@ FPS는 1초 동안 표시되는 영상의 프레임 수를 의미한다.
 
 여기에 공부한 내용을 작성하면 된다.
 
+
+<img width="2160" height="164" alt="image" src="https://github.com/user-attachments/assets/2f431493-67af-4715-97fc-1d6b00744e48" />
 ![Uploading image.png…]()
 
 1. 프레임 단위 영상 획득이란?
