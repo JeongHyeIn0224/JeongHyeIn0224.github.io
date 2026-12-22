@@ -1,5 +1,5 @@
 
-
+---
 layout: post
 title: "카메라 FPS와 Latency의 차이"
 date: 2026-12-22
